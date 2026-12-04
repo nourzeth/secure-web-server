@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: secure-web-server:local
+    container_name: secure-web
+    ports:
+      - "80:80"
+    restart: unless-stopped
